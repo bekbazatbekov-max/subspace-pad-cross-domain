@@ -1,0 +1,13 @@
+target,K,comparison,diff,ci_low,ci_high,p_boot,n_pairs
+OULU,5,all_r20 - logreg,3.42,2.53,4.36,0.0,30
+OULU,5,all_r20 - tgt_only,2.64,1.27,3.67,0.0,30
+OULU,10,all_r20 - logreg,1.07,0.28,2.15,0.008,30
+OULU,10,all_r20 - tgt_only,1.89,1.27,2.59,0.0,30
+OULU,20,all_r20 - logreg,1.44,0.44,2.46,0.006,30
+OULU,20,all_r20 - tgt_only,1.88,1.3,2.33,0.0,30
+RA,5,all_r20 - logreg,-1.05,-2.25,0.14,0.094,30
+RA,5,all_r20 - tgt_only,-1.81,-3.78,-0.1,0.034,30
+RA,10,all_r20 - logreg,-2.58,-3.78,-1.27,0.0,30
+RA,10,all_r20 - tgt_only,-0.46,-1.47,0.88,0.482,30
+RA,20,all_r20 - logreg,-2.95,-4.04,-1.59,0.0,30
+RA,20,all_r20 - tgt_only,0.54,0.05,1.21,0.014,30
